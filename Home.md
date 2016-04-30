@@ -1,1 +1,1 @@
-Welcome to the guclink-organizer-service wiki!
+GUCLINK Organizer subsystem Wiki!
